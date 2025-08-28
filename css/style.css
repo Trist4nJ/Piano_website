@@ -1,0 +1,461 @@
+
+/*Général*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    justify-content: center;
+}
+
+body {
+    background-color: rgb(25, 24, 24);
+}
+
+p {
+    color: rgb(219, 221, 221);
+    text-align: justify;
+    font-weight: 300;
+}
+
+p > a, .links {
+    text-decoration: none;
+    color: #a96a4a;
+    transition: 1s;
+    /*#7f6953*/
+}
+
+h1 {
+    position: absolute;
+    font-size: 48px;
+    font-weight: 500;
+    padding-left: 3.4%;
+    color: rgb(219, 221, 221);
+}
+
+
+/*Header*/
+header {
+    display: flex;
+    margin: 0;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(182, 182, 182);
+    padding: 20px;
+    padding-left: 3%;
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    transition: .5s;
+}
+
+header #logo {
+    color: rgb(66, 66, 65);
+    position: relative;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 40px;
+    padding-left: 20px;
+}
+
+header nav {
+    margin: 10px;
+    margin-right: 3%;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(65, 66, 66);
+    padding: 8px;
+    margin: 10px;
+    font-weight: 400;
+    transition: 0.5s;
+    font-size: 16px;
+}
+
+nav a:hover {
+    transition: 0.5s;
+    color: aliceblue;
+}
+
+nav a.active {
+    color: aliceblue;
+}
+
+.sticky {
+    background-color: rgb(25, 24, 24);
+    padding: 5px;
+}
+
+.sticky #logo {
+    padding-left: 20px;
+    color: aliceblue;
+}
+
+.sticky nav a {
+    color: rgb(140, 140, 140);
+}
+
+.sticky nav a.active, .sticky nav a:hover {
+    color: aliceblue;
+}
+
+
+/*Section*/
+
+
+main {
+    min-height: 90vh;
+    padding: 50px;
+    padding-top: 13%;
+    padding-bottom: 8.5%;
+}
+
+section {
+    color: aliceblue;
+    display: flex;
+}
+
+div {
+    text-align: center;
+    padding: 10px;
+}
+
+
+
+/*Footer*/
+
+footer {
+    background-color: rgb(182, 182, 182);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer p {
+    color: rgb(25, 24, 24);
+    line-height: 40px;
+}
+
+footer h1 {
+    color: rgb(25, 24, 24);
+    position: relative;
+    text-align: left;
+    font-weight: 300;
+}
+
+.contact {
+    display: flex;
+    flex-direction: row;
+    width: 10%;
+    justify-content: space-between;
+}
+
+.contact i {
+    color: rgb(25, 24, 24);
+    margin-right: 30px;
+    padding: 5px;
+    margin-left: -10px;
+    transition: 0.5s;
+}
+
+.useful-links {
+    text-align: left;
+}
+
+.useful-links a {
+    transition: 0.5s;
+}
+
+.useful-links h3 {
+    margin-left: 10px;
+}
+
+.newsletterForm form h3 {
+    margin-left: 5px;
+}
+
+.contact i:hover, .social-media i:hover {
+    transform: translateY(-3px);
+} 
+
+.useful-links a, .social-media a {
+    text-decoration: none;
+    color: rgb(25, 24, 24);
+}
+
+.useful-links ul {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.useful-links li {
+    list-style-type: none;
+    font-weight: 300;
+    margin: 13px;
+}
+
+.useful-links li a:hover {
+    color: aliceblue;
+}
+
+.social-media i {
+    font-size: 30px;
+    margin: 5px;
+    margin-top: 20px;
+    transition: 0.5s;
+}
+
+.newsletterForm form{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.newsletterForm form p {
+    font-size: 12px;
+}
+
+.newsletterForm form a {
+    text-decoration: none;
+    color: rgb(25, 24, 24);
+    font-weight: 500;
+}
+
+form input, form button {
+    padding: 10px;
+    background-color: rgb(140, 140, 140);
+    border: 1px solid rgb(140, 140, 140);
+    margin: 5px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+form input[type="text"]:focus, form input[type="email"]:focus {
+    background-color: aliceblue;
+} 
+
+form button:hover {
+    box-shadow: inset 5px 2px 5px rgb(112, 114, 114),
+                inset -5px -2px 5px rgb(112, 114, 114);
+}
+
+/* Responsive design*/
+
+/* Responsive pour petit ordinateur*/
+
+@media (max-width: 1200px) {
+    header {
+        display: flex;  
+    }
+    header nav {
+        margin-left: 7%;
+    }
+
+    h1, h2 {
+        position: relative;
+        text-align: center;
+        font-size: 3em;
+        margin-top: 5%;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    main .presentationSection {
+        display: flex;
+        flex-direction: column;
+    }
+
+    main p {
+        align-items: center;
+        font-size: 18px;
+    }
+    main .textContainer {
+        width: 100%;
+        padding: 5%;
+    }
+
+    main .imgContainer{
+        height: 400px;
+        width: auto;
+    }
+}
+
+/* Responsive pour Tablettes*/
+
+@media (max-width: 768px) {
+    header {
+        height: 12%;   
+    }
+
+    header #logo {
+        font-size: 2em;
+    }
+
+    header nav {
+        margin-left: 7%;
+    }
+
+    .sticky {
+        height: 80px;
+    }
+
+    h1, h2 {
+        position: relative;
+        text-align: center;
+        font-size: 2.5em;
+        margin-top: 10%;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    main .presentationSection {
+        display: flex;
+        flex-direction: column;
+    }
+
+    main p {
+        align-items: center;
+        font-size: 18px;
+    }
+    main .textContainer {
+        width: 100%;
+        padding: 5%;
+    }
+
+    main .imgContainer{
+        width: 100%;
+        height: 350px;
+    }
+
+    .box {
+        height: 50px;
+        width: 100px;
+    }
+
+    footer {
+        display: grid;
+        align-items: center;
+        justify-content: center;
+    }
+
+    footer h1 {
+        font-size: 3em;
+    }
+
+    footer h1, footer p, footer .useful-links {
+        text-align: center;
+    }
+
+    .contact {
+        justify-content: center;
+        margin-left: 50%;
+    }
+
+    .useful-links ul{
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+    }
+
+    .newsletterForm form {
+        align-items: center;
+    }
+
+}
+
+/*Responsive pour Téléphone*/
+
+@media (max-width: 480px) {
+    header {
+        height: 12%;
+    }
+
+    header #logo {
+        font-size: 2em;
+    }
+
+    header nav {
+        margin-left: 7%;
+    }
+
+    header nav a{
+        display: inline-block;
+        padding: 0;
+        margin: 2px;
+        font-size: 1em;
+    }
+
+    .sticky {
+        height: 60px;
+    }
+
+    h1, h2 {
+        position: relative;
+        text-align: center;
+        font-size: 2em;
+        margin-top: 15%;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    main .presentationSection {
+        display: flex;
+        flex-direction: column;
+    }
+
+    main p {
+        align-items: center;
+        line-height: 20px;
+        font-size: 16px;
+    }
+    main .textContainer {
+        width: 100%;
+        padding: 5%;
+    }
+
+    main .imgContainer{
+        width: 100%;
+        height: 200px;
+    }
+
+    .box {
+        height: 50px;
+        width: 100px;
+    }
+
+    footer {
+        display: grid;
+        align-items: center;
+        justify-content: center;
+    }
+
+    footer h1, footer p, footer .useful-links {
+        text-align: center;
+    }
+
+    .contact {
+        justify-content: center;
+        margin-left: 50%;
+    }
+
+    .useful-links ul{
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+    }
+
+    .newsletterForm form {
+        align-items: center;
+    }
+
+}

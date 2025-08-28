@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <title>Piano Numérique</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+    <link rel="stylesheet" type="text/css" href="../css/piano.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/abd1456651.js" crossorigin="anonymous"></script>
+    <script src="../js/piano.js"></script>
+</head>
+<body>
+<header>
+    <a href="accueil.html" id="logo">PIANO</a>
+    <nav>
+        <a href="accueil.html">Accueil</a>
+        <a href="histoire.html">Histoire</a>
+        <a href="compositeurs.html">Compositeurs</a>
+        <a href="pianos.html" class="active">Pianos</a>
+        <a href="aPropos.html">À propos</a>
+    </nav>
+</header>
+<section>
+    <div class="piano-container">
+        <div class="piano-keys">
+            <div class="key white" data-note="q"><span>Q</span></div>
+            <div class="key black" data-note="z"><span>Z</span></div>
+            <div class="key white" data-note="s"><span>S</span></div>
+            <div class="key black" data-note="e"><span>E</span></div>
+            <div class="key white" data-note="d"><span>D</span></div>
+            <div class="key white" data-note="f"><span>F</span></div>
+            <div class="key black" data-note="t"><span>T</span></div>
+            <div class="key white" data-note="g"><span>G</span></div>
+            <div class="key black" data-note="y"><span>Y</span></div>
+            <div class="key white" data-note="h"><span>H</span></div>
+            <div class="key black" data-note="u"><span>U</span></div>
+            <div class="key white" data-note="j"><span>J</span></div>
+            <div class="key white" data-note="k"><span>K</span></div>
+            <div class="key black" data-note="o"><span>O</span></div>
+            <div class="key white" data-note="l"><span>L</span></div>
+            <div class="key black" data-note="p"><span>P</span></div>
+            <div class="key white" data-note="m"><span>M</span></div>
+        </div>
+    </div>
+    <!-- Ajout du texte en dessous du piano -->
+    <div class="piano-description">
+        <h2>Vous ne savez pas en jouer ?</h2>
+        <p>C'est simple, en deux minutes, vous allez apprendre le secret de<a href="https://www.youtube.com/watch?v=UDVtMYqUAyw"> Interstellar</a> :</p>
+        <ul>
+            <li>( H + 1s pause puis m ) x2 </li>
+            <li>( J + 1s pause puis m ) x2</li>
+            <li>( K + 1s pause puis m ) x2</li>
+            <li>( L + 1s pause puis m ) x2</li>
+        </ul>
+    </div>
+</section>
+<footer>
+    <div class="info">
+        <h1>PIANO</h1><br>
+        <p>30 - 32 Avenue de la république</p>
+        <p>94800 Villejuif</p>
+        <div class="contact">
+            <a href="tel:0123456789"><i class="fa-solid fa-phone"></i></a>
+            <a href="mailto:pianocompagny@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+        <p>©️2024 Tristan Martinez - Sohaïb Bouaou</p>
+        <p>Tous droits réservés.</p>
+    </div>
+    <div class="useful-links">
+        <h3>À PROPOS</h3>
+        <ul>
+            <li><a href="accueil.html" class="active">Accueil</a></li>
+            <li><a href="histoire.html">Histoire</a></li>
+            <li><a href="compositeurs.html">Compositeurs</a></li>
+            <li><a href="pianos.html">Pianos</a></li>
+            <li><a href="aPropos.html">À propos</a></li>
+        </ul>
+    </div>
+    <div class="social-media">
+        <h3>SUIVEZ-NOUS</h3>
+        <a href=""><i class="fa-brands fa-square-x-twitter"></i></a>
+        <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://x.com/?lang=fr" target="_blank"><i class="fa-brands fa-square-x-twitter"></i></a>
+        <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+        <a href="https://fr.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    <div class="newsletterForm">
+        <form onsubmit="resetForm(event)">
+            <h3>NEWSLETTER</h3>
+            <input type="text" placeholder="Prénom" id="prenom" required>
+            <input type="email" placeholder="Email" id="email" required>
+            <p><input type="checkbox" required>J'accepte la <a href="#">politique de confidentialité</a></p>
+            <button type="submit">Envoyer</button>
+        </form>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+<script type="text/javascript">
+    AOS.init();
+    window.addEventListener("scroll", function() {
+        var header = document.querySelector("header");
+        header.classList.toggle("sticky", window.scrollY > 0);
+    });
+</script>
+</body>
+</html>

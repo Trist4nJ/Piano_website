@@ -1,0 +1,131 @@
+<!DOCTYPE html> <!-- Version 5 de HTML-->
+<html lang="fr"> <!-- Précision de la langue pour le navigateur-->
+    <head> <!-- Entête du document HTML -->
+        <title>Piano Compagny - À propos</title> <!-- Indique au navigateur quel titre vous donnez à votre page -->
+        <meta charset="UTF-8"> <!-- précise l'encodage des caractère à UTF-8-->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" type="text/css" href="../css/style.css">
+        <link rel="stylesheet" type="text/css" href="../css/aPropos.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/abd1456651.js" crossorigin="anonymous"></script>
+        <script src="../js/script.js"></script>
+        
+    </head><!-- Fin de la balise d'entête -->
+    <body><!-- Début du code de la page web -->
+        <header>
+            <a href="accueil.html" id="logo">PIANO</a>
+            <nav>
+                <a href="accueil.html">Accueil</a>
+                <a href="histoire.html">Histoire</a>
+                <a href="compositeurs.html">Compositeurs</a>
+                <a href="pianos.html">Pianos</a>
+                <a href="aPropos.html" class="active">À propos</a>
+            </nav>
+        </header>
+
+        <div class="about">
+
+            <div class="box-container">
+
+                <div class="box" data-aos="fade-up" data-aos-duration="700">
+
+                    <div class="imgContainer">
+
+                        <img src="../images/memoji-tristan.png" alt="Memoji Tristan">
+
+                    </div>
+
+                    <div class="textContent">
+                        <h2>Tristan Martinez</h2>
+                        <h3>Étudiant - Développeur</h3>
+                        <p>Je me suis occupé de la page d'accueil, la page à propos (sans le responsive), la page des mentions légales, la page compositeurs avec le slider, du footer et du header ainsi que du responsive design de ces pages. </p>
+                    </div>
+
+                </div>   
+            </div>
+            
+            <div class="box-container">
+
+                <div class="box" data-aos="fade-left" data-aos-duration="700">
+
+                    <div class="imgContainer">
+
+                        <img src="../images/sohaib-memoji.png" alt="Memoji Sohaïb">
+
+                    </div>
+
+                    <div class="textContent">
+                        <h2>Sohaïb Bouaou</h2>
+                        <h3>Étudiant - Développeur</h3>
+                        <p>Je me suis occupé de la page piano, de la page histoire ainsi que le responsive design de ces pages et de celui de la page à propos.</p>
+                    </div>
+
+                </div>   
+            </div>
+            
+        </div>
+
+        <footer>
+
+            <div class="info">
+
+            <h1>PIANO</h1><br>
+            <p>30 - 32 Avenue de la république</p>
+            <p>94800 Villejuif</p>
+
+            <div class="contact">
+                <a href="tel:0123456789"><i class="fa-solid fa-phone"></i></a>
+                <a href="mailto:pianocompagny@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+
+            <p>©️2024 Tristan Martinez - Sohaïb Bouaou</p>
+            <p>Tous droits réservés.<br><a href="../html/mentions-legales.html">Mentions légales</a></p>
+
+            </div>
+
+            <div class="useful-links">
+                <h3>À PROPOS</h3>
+                <ul>
+                    <li><a href="accueil.html" class="active">Accueil</a></li>
+                    <li><a href="histoire.html">Histoire</a></li>
+                    <li><a href="compositeurs.html">Compositeurs</a></li>
+                    <li><a href="pianos.html">Pianos</a></li>
+                    <li><a href="aPropos.html">À propos</a></li>
+                </ul>
+            </div>
+
+            <div class="social-media">
+
+                <h3>SUIVEZ-NOUS</h3>
+                
+                <a href="https://x.com/?lang=fr" target="_blank"><i class="fa-brands fa-square-x-twitter"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                <a href="https://fr.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+
+            <div class="newsletterForm">
+                <form onsubmit="resetForm(event)">
+                    <h3>NEWSLETTER</h3>
+                    <input type="text" placeholder="Prénom" id="prenom" required>
+                    <input type="email" placeholder="Email" id="email" required>
+                    <p><input type="checkbox" required>J'accepte la <a href="#">politique de confidentialité</a></p>
+                    <button type="submit">Envoyer</button>
+                </form>
+            </div>
+        </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+    window.addEventListener("scroll", function() {
+        var header = document.querySelector("header");
+        header.classList.toggle("sticky", window.scrollY > 0);
+    });
+</script>
+    </body><!-- Fin du code de la page web -->
+
+</html><!-- Fin du document -->
+

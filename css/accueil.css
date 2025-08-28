@@ -1,0 +1,202 @@
+/*Section de présentation*/
+
+
+.presentationSection
+ {
+    padding-left: 4%;
+ }
+
+.textContainer {
+    width: 50%;
+    padding: 50px;
+    padding-left: 0%;
+    padding-top: 10%;
+    font-size: 18.5px;
+}
+
+.textContainer p {
+    margin: auto;
+}
+
+.imgContainer {
+    width: 50%;
+    background-image: url('../images/piano.png');
+    background-size: cover;
+    background-position: center;
+    height: 335px;
+    margin-right: 1%;
+    margin-top: 10%;
+}
+
+
+/*1ère section de transition */
+
+
+.BGsection1 {
+    background-image: url('../images/concert_steinway.jpg');
+    min-height: 50vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.BGsection1 h2{
+    margin: auto;
+    font-size: 50px;
+}
+
+
+/*2e section de transition */
+
+
+.BGsection2 {
+    background-image: url('../images/concerto.png');
+    min-height: 50vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.BGsection2 h2{
+    margin: auto;
+    font-size: 50px;
+}
+
+
+
+/*Section cartes*/
+
+
+
+.container {
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 10%;
+}
+
+.box {
+    position: relative;
+    width: 300px;
+    height: 400px;
+    background-color: #000;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.box .imgBx {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.box .imgBx img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+    border-radius: 20px;
+}
+
+.box:hover .imgBx img {
+    opacity: 0;
+}
+
+.box .content {
+    position: absolute;
+    bottom: 20px;
+    left: 10%;
+    width: 80%;
+    height: 60px;
+    background-color: #b6b6b6;
+    overflow: hidden;
+    transition: 0.5s;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+.box:hover .content {
+    height: 100%;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    border-radius: 20px;
+    background-color: #b6b6b6;
+}
+
+.box .content h3 {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    color: aliceblue;
+}
+
+.box:hover .content h3 {
+    color: rgb(25, 24, 24);
+}
+
+.box .content p {
+    padding: 15px;
+    opacity: 0;
+    line-height: 1.2em;
+    transition: opacity 0.5s;
+    text-align: justify;
+    color: rgb(25, 24, 24);
+    font-size: 15px;
+}
+
+.box:hover .content p{
+    opacity: 1;
+    transition-delay: 0.36s;
+}
+
+.box:hover .content a{
+    animation: discover 0.5s forwards;
+    animation-delay: 0.7s;
+}
+
+.box:hover .content a:hover{
+    opacity: 1;
+    transition-delay: 0s;
+}
+
+.box .content a {
+    opacity: 0;
+    position: absolute;
+    text-decoration: none;
+    padding: 7.5px;
+    margin: 0 10px 20px;
+    background-color: rgb(25, 24, 24);
+    color: aliceblue;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+.box .content a:hover {
+    transform: scale(0.9);
+}
+
+@keyframes discover {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+    
+}
+
